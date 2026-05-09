@@ -336,7 +336,7 @@ export default function App() {
           <div className="space-y-4">
             {[
               {
-                name: "Monster Kaur",
+                name: "Manveer Kaur",
                 role: "Super Admin",
                 initials: "MK",
                 color:
@@ -385,7 +385,7 @@ export default function App() {
 
               <div className="min-w-0">
                 <p className="text-white font-medium truncate">
-                  Monster Kaur
+                  Manveer Kaur
                 </p>
 
                 <p className="text-white/50 text-sm">
@@ -472,7 +472,7 @@ export default function App() {
 
               <div className="hidden md:block">
                 <p className="font-semibold">
-                  Monster Kaur
+                  Manveer Kaur
                 </p>
 
                 <p
